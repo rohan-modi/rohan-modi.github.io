@@ -793,3 +793,22 @@
       background-position-x: 30%;
     }
   }
+
+
+
+
+
+
+
+.courses-row + .courses-row {
+    margin-top: 60px;
+}
+
+/* .courses-row {
+    margin-left: 40;
+    margin-right: 0;
+} */
+
+.courses-row > .col:first-child {
+    padding-left: 25;
+}
